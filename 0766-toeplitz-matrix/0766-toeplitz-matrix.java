@@ -1,27 +1,29 @@
 class Solution {
-    public boolean isToeplitzMatrix(int[][] matrix) {
-        for(int i=0;i<matrix.length;i++){
-            int j=0;
-            int row=i;
-            while(row<matrix.length-1 && j<matrix[0].length-1){
-                if(matrix[row][j]!=matrix[row+1][j+1]){
+    public boolean isToeplitzMatrix(int[][] mat) {
+
+        for(int j=0;j<mat[0].length;j++){
+            int row=0;
+            int col=j;
+            while(row<mat.length-1 && col<mat[0].length-1){
+                if(mat[row][col]!=mat[row+1][col+1]){
                     return false;
                 }
                 row++;
-                j++;
+                col++;
             }
         }
-        for(int j=1;j<matrix[0].length;j++){
-            int i=0;
-            int col=j;
-            while(i<matrix.length-1 && col<matrix[0].length-1){
-                if(matrix[i][col]!=matrix[i+1][col+1]){
+        for(int i=1;i<mat.length;i++){
+            int row=i;
+            int col=0;
+            while(row<mat.length-1 && col<mat[0].length-1){
+                if(mat[row][col]!=mat[row+1][col+1]){
                     return false;
                 }
-                i++;
+                row++;
                 col++;
             }
         }
         return true;
+        
     }
 }
