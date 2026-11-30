@@ -49,6 +49,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/AsmaA5678/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1046-last-stone-weight](https://github.com/AsmaA5678/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/AsmaA5678/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1424-diagonal-traverse-ii](https://github.com/AsmaA5678/LeetCode/tree/main/1424-diagonal-traverse-ii/) | Medium |
 | [1470-shuffle-the-array](https://github.com/AsmaA5678/LeetCode/tree/main/1470-shuffle-the-array/) | Easy |
@@ -267,6 +268,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AsmaA5678/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/AsmaA5678/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -310,6 +312,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0566-reshape-the-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0766-toeplitz-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/0867-transpose-matrix/) | Easy |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2373-largest-local-values-in-a-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [3446-sort-matrix-by-diagonals](https://github.com/AsmaA5678/LeetCode/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
