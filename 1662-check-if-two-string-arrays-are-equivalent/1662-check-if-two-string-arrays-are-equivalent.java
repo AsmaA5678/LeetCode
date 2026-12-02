@@ -7,9 +7,7 @@ class Solution {
     public String arrayToString(String[] word){
         StringBuilder res=new StringBuilder();
         for(int i=0;i<word.length;i++){
-            for(int j=0;j<word[i].length();j++){
-                res.append(word[i].charAt(j));
-            }
+                res.append(word[i]);
         }
         return res.toString();
     }
