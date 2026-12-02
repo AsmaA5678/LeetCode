@@ -62,6 +62,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/AsmaA5678/LeetCode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AsmaA5678/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AsmaA5678/LeetCode/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AsmaA5678/LeetCode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AsmaA5678/LeetCode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/2342-max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
@@ -187,6 +188,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AsmaA5678/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/AsmaA5678/LeetCode/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AsmaA5678/LeetCode/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AsmaA5678/LeetCode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AsmaA5678/LeetCode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -387,4 +389,8 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AsmaA5678/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/AsmaA5678/LeetCode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->
