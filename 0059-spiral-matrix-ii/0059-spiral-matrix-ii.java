@@ -1,14 +1,14 @@
 class Solution {
     public int[][] generateMatrix(int n) {
+        int x=1;
         int[][] result=new int[n][n];
         int left=0;
         int right=n-1;
         int top=0;
         int bottom=n-1;
-        int x=1;
-        while(left<=right && top<=bottom){
-            for(int j=left;j<=right;j++){
-                result[top][j]=x;
+        while(top<=bottom && left<=right && x<=n*n){
+            for(int i=left;i<=right;i++){
+                result[top][i]=x;
                 x++;
             }
             top++;
@@ -17,8 +17,8 @@ class Solution {
                 x++;
             }
             right--;
-            for(int j=right;j>=left;j--){
-                result[bottom][j]=x;
+            for(int i=right;i>=left;i--){
+                result[bottom][i]=x;
                 x++;
             }
             bottom--;
