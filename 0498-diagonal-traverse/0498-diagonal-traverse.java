@@ -1,49 +1,52 @@
 class Solution {
     public int[] findDiagonalOrder(int[][] mat) {
-        int[] result=new int[mat[0].length*mat.length];
-        int l=0;
+        int n=mat.length;
+        int m=mat[0].length;
+        int[] result=new int[n*m];
         int diagonal=0;
-
-        for(int k=0;k<mat.length;k++){
+        int c=0;
+        for(int k=0;k<n;k++){
             int i=k;
             int j=0;
-            int start=l;
-            while(i>=0 && j<mat[0].length){
-                result[l]=mat[i][j];
-                l++;
+            int start=c;
+            while(i>=0 && j<m){
+                result[c]=mat[i][j];
                 i--;
                 j++;
+                c++;
             }
             if(diagonal%2==1){
-                reverse(result,start,l-1);
+                reverse(result,start,c-1);
             }
             diagonal++;
         }
-        for(int k=1;k<mat[0].length;k++){
-            int i=mat.length-1;
+        for(int k=1;k<m;k++){
             int j=k;
-            int start=l;
-            while(i>=0 && j<mat[0].length){
-                result[l]=mat[i][j];
-                l++;
+            int i=n-1;
+            int start=c;
+            while(i>=0 && j<m){
+                result[c]=mat[i][j];
                 i--;
                 j++;
+                c++;
             }
             if(diagonal%2==1){
-                reverse(result,start,l-1);
+                reverse(result,start,c-1);
             }
             diagonal++;
         }
         return result;
     }
-    private void reverse(int[] result, int left, int right) {
-    while (left < right) {
-        int temp = result[left];
-        result[left] = result[right];
-        result[right] = temp;
-
-        left++;
-        right--;
+    public int[] reverse(int[] result,int start,int c){
+        int right=c;
+        int left=start;
+        while(right>left){
+            int temp=result[left];
+            result[left]=result[right];
+            result[right]=temp;
+            right--;
+            left++;
+        }
+        return result;
     }
-}
 }
