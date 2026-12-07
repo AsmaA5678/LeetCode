@@ -1,12 +1,12 @@
 class Solution {
     public int[][] generateMatrix(int n) {
         int[][] result=new int[n][n];
-        int right=n-1;
         int left=0;
+        int right=n-1;
         int top=0;
         int bottom=n-1;
         int x=1;
-        while(top<=bottom && right>=left && x<=n*n){
+        while(left<=right && left<=right && x<=n*n){
             for(int i=left;i<=right;i++){
                 result[top][i]=x;
                 x++;
