@@ -37,16 +37,13 @@ class Solution {
         }
         return result;
     }
-    public int[] reverse(int[] result,int start,int c){
-        int right=c;
-        int left=start;
-        while(right>left){
-            int temp=result[left];
-            result[left]=result[right];
-            result[right]=temp;
-            right--;
-            left++;
+    public void reverse(int[] result,int start,int c){
+        while(start<c){
+            int temp=result[start];
+            result[start]=result[c];
+            result[c]=temp;
+            start++;
+            c--;
         }
-        return result;
     }
 }
