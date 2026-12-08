@@ -1,37 +1,39 @@
 class Solution {
     public int[][] sortMatrix(int[][] grid) {
-        for(int j=1;j<grid[0].length;j++){
-            sortDiagonal(grid,0,j);
+        int n=grid.length;
+        int m=grid[0].length;
+        for(int i=0;i<n;i++){
+            int j=0;
+            sort(grid,i,j);
         }
-
-        for(int i=0;i<grid.length;i++){
-           sortDiagonal(grid,i,0);
+        for(int j=1;j<m;j++){
+            int i=0;
+            sort(grid,i,j);
         }
         return grid;
     }
-    public PriorityQueue<Integer> sortDiagonal(int[][] grid, int i, int j){
-        PriorityQueue<Integer> heap;
+    public void sort(int[][] grid,int i,int j){
+        int n=grid.length;
+        int m=grid[0].length;
+         PriorityQueue<Integer> heap;
         if(j>i){
-            heap = new PriorityQueue<>();
+            heap=new PriorityQueue<>();
         }else{
             heap=new PriorityQueue<>(Comparator.reverseOrder());
         }
-        int r=i;
-        int c=j;
-        while(r<grid.length && c<grid[0].length){
-            heap.offer(grid[r][c]);
-            r++;
-            c++;
+        int row=i;
+        int col=j;
+        while(row<n && col<m){
+            heap.offer(grid[row][col]);
+            row++;
+            col++;
         }
-
-        r=i;
-        c=j;
-        while(r<grid.length && c<grid[0].length){
-                grid[r][c]=heap.poll();
-                r++;
-                c++;
+        row=i;
+        col=j;
+        while(row<n && col<m){
+            grid[row][col]=heap.poll();
+            row++;
+            col++;
         }
-
-        return heap;
     }
 }
