@@ -106,6 +106,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/AsmaA5678/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/AsmaA5678/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/AsmaA5678/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Pigeonhole Principle
@@ -130,6 +131,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0007-reverse-integer](https://github.com/AsmaA5678/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0048-rotate-image](https://github.com/AsmaA5678/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/AsmaA5678/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0231-power-of-two](https://github.com/AsmaA5678/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/AsmaA5678/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/AsmaA5678/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/AsmaA5678/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
@@ -405,4 +407,8 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AsmaA5678/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/AsmaA5678/LeetCode/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
