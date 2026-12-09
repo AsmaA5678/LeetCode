@@ -3,62 +3,63 @@ class Solution {
         List<String> result=new ArrayList<>();
         int i=0;
         while(i<words.length){
-            int j=words[i].length();
-            int k=i;
+            int j=i;
+            int k=0;
             StringBuilder current=new StringBuilder();
-            while(k<words.length && j<=maxWidth){
-                current.append(words[k]);
-                k++;
+            while(k<=maxWidth && j<words.length){
+                int len=words[j].length();
+                if(k+len>maxWidth) break;
+                k+=len;
+                if(k<=maxWidth)current.append(words[j]);
+                if(k<maxWidth){
+                    current.append(" ");
+                    k++;
+                }
                 j++;
-                if(k<words.length)j+=words[k].length();     
-                if(j<=maxWidth && k<words.length) current.append(" ");
             }
-            if (k == words.length) {                                          // fix 3: last line
-                while (current.length() < maxWidth) current.append(" ");
+            if(current.charAt(current.length()-1)==' '){
+                current.setLength(current.length()-1);
+            }
+            if(j==words.length || j-i==1){
+                int spaces=maxWidth-current.length();
+                while(spaces!=0){
+                    current.append(" ");
+                    spaces--;
+                }
                 result.add(current.toString());
-            } else {
-                result.add(justify(current, maxWidth));
+            }else{
+                result.add(justify(current,maxWidth));
             }
-            i=k;
+            i=j;
         }
         return result;
     }
-    public String justify(StringBuilder current,int maxWidth){
+    public String justify(StringBuilder str,int maxWidth){
         StringBuilder result=new StringBuilder();
-        int size=current.length();
-        int spaces=maxWidth-size;
-        int spacesCount=0;
-        for(int i=0;i<current.length();i++){
-            if (current.charAt(i) == ' ' && (i == 0 || current.charAt(i - 1) != ' ')) {
-                spacesCount++;
+        int countSpaces=0;
+        for(int i=0;i<str.length();i++){
+            if(str.charAt(i)==' '){
+                countSpaces++;
             }
         }
-        if(spacesCount!=0){
-            int x=spaces/spacesCount;
-            int rest=spaces%spacesCount;
-            for(int i=0;i<current.length();i++){
-                if(current.charAt(i)!=' '){
-                    result.append(current.charAt(i));
-                }else{
-                    int a=x+1;
-                    while(a!=0){
-                        result.append(" ");
-                        a--;
-                    }
-                    if(rest>0){
-                        result.append(" ");
-                        rest--;
-                    }
+        int spaces=(maxWidth-str.length())/countSpaces;
+        int rest=(maxWidth-str.length())%countSpaces;
+        for(int i=0;i<str.length();i++){
+            if(str.charAt(i)==' '){
+                int s=spaces;
+                while(s!=0){
+                    result.append(" ");
+                    s--;
                 }
-            }
-        }else{
-            result=current;
-            while(spaces!=0){
+                if(rest!=0){
+                    result.append(" ");
+                    rest--;
+                }
                 result.append(" ");
-                spaces--;
+            }else{
+                result.append(str.charAt(i));
             }
         }
-        
         return result.toString();
     }
 }
