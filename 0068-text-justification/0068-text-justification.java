@@ -3,63 +3,44 @@ class Solution {
         List<String> result=new ArrayList<>();
         int i=0;
         while(i<words.length){
+            int letters=0;
             int j=i;
-            int k=0;
-            StringBuilder current=new StringBuilder();
-            while(k<=maxWidth && j<words.length){
-                int len=words[j].length();
-                if(k+len>maxWidth) break;
-                k+=len;
-                if(k<=maxWidth)current.append(words[j]);
-                if(k<maxWidth){
-                    current.append(" ");
-                    k++;
-                }
+            //pack wich words go on this line
+            while(j<words.length && letters+(j-i)+words[j].length()<=maxWidth){
+                letters+=words[j].length();
                 j++;
             }
-            if(current.charAt(current.length()-1)==' '){
-                current.setLength(current.length()-1);
-            }
-            if(j==words.length || j-i==1){
-                int spaces=maxWidth-current.length();
-                while(spaces!=0){
-                    current.append(" ");
-                    spaces--;
+            //decide what kind last line or one word or justify
+            int count=j-i;
+            boolean leftAlign=(j==words.length) || count==1;
+
+            //build justify
+            StringBuilder current=new StringBuilder();
+            if(leftAlign){
+                for(int t=i;t<j;t++){
+                    current.append(words[t]);
+                    if(t<j-1) current.append(' ');
                 }
-                result.add(current.toString());
+                while(current.length()<maxWidth) current.append(' ');
             }else{
-                result.add(justify(current,maxWidth));
+                int gaps=count-1;
+                int spaces=maxWidth-letters;
+                int each=spaces/gaps;
+                int extra=spaces%gaps;
+                for(int t=i;t<j;t++){
+                    current.append(words[t]);
+                    if(t<j-1){
+                        current.append(" ".repeat(each));
+                        if(extra>0){
+                            current.append(" ");
+                            extra--;
+                        }
+                    }        
+                }
             }
+            result.add(current.toString());
             i=j;
-        }
+        } 
         return result;
-    }
-    public String justify(StringBuilder str,int maxWidth){
-        StringBuilder result=new StringBuilder();
-        int countSpaces=0;
-        for(int i=0;i<str.length();i++){
-            if(str.charAt(i)==' '){
-                countSpaces++;
-            }
-        }
-        int spaces=(maxWidth-str.length())/countSpaces;
-        int rest=(maxWidth-str.length())%countSpaces;
-        for(int i=0;i<str.length();i++){
-            if(str.charAt(i)==' '){
-                int s=spaces;
-                while(s!=0){
-                    result.append(" ");
-                    s--;
-                }
-                if(rest!=0){
-                    result.append(" ");
-                    rest--;
-                }
-                result.append(" ");
-            }else{
-                result.append(str.charAt(i));
-            }
-        }
-        return result.toString();
     }
 }
