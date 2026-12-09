@@ -130,6 +130,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0007-reverse-integer](https://github.com/AsmaA5678/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0048-rotate-image](https://github.com/AsmaA5678/LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/AsmaA5678/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0258-add-digits](https://github.com/AsmaA5678/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/AsmaA5678/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/AsmaA5678/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/AsmaA5678/LeetCode/tree/main/0415-add-strings/) | Easy |
@@ -199,6 +200,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0054-spiral-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/AsmaA5678/LeetCode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0068-text-justification](https://github.com/AsmaA5678/LeetCode/tree/main/0068-text-justification/) | Hard |
+| [0258-add-digits](https://github.com/AsmaA5678/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [0289-game-of-life](https://github.com/AsmaA5678/LeetCode/tree/main/0289-game-of-life/) | Medium |
 | [0412-fizz-buzz](https://github.com/AsmaA5678/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/AsmaA5678/LeetCode/tree/main/0415-add-strings/) | Easy |
@@ -343,6 +345,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/AsmaA5678/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AsmaA5678/LeetCode/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Prime Factorization
 | Problem Name | Difficulty |
