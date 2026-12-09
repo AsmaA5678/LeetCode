@@ -84,6 +84,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0088-merge-sorted-array](https://github.com/AsmaA5678/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AsmaA5678/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/AsmaA5678/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0344-reverse-string](https://github.com/AsmaA5678/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0443-string-compression](https://github.com/AsmaA5678/LeetCode/tree/main/0443-string-compression/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AsmaA5678/LeetCode/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AsmaA5678/LeetCode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
@@ -171,6 +172,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0038-count-and-say](https://github.com/AsmaA5678/LeetCode/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/AsmaA5678/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0068-text-justification](https://github.com/AsmaA5678/LeetCode/tree/main/0068-text-justification/) | Hard |
+| [0344-reverse-string](https://github.com/AsmaA5678/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/AsmaA5678/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/AsmaA5678/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/AsmaA5678/LeetCode/tree/main/0415-add-strings/) | Easy |
