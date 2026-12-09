@@ -1,15 +1,16 @@
 class Solution {
     public int addDigits(int num) {
-        int length = String.valueOf(Math.abs(num)).length();
-        if(length==1) return num;
-        int[] digits = String.valueOf(Math.abs(num))
-                     .chars()
-                     .map(c -> c - '0')
-                     .toArray();
-        int newNum=0;
-        for(int digit: digits){
-            newNum+=digit;
+        int number=num;
+        while(number>=10){
+            int current=number;
+            int count=0;
+            while(current!=0){
+                count+=current%10;
+                current=current/10;
+            }
+            number=count;
         }
-        return addDigits(newNum);
+        return number;
+        
     }
 }
