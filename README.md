@@ -61,6 +61,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AsmaA5678/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1816-truncate-sentence](https://github.com/AsmaA5678/LeetCode/tree/main/1816-truncate-sentence/) | Easy |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AsmaA5678/LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/AsmaA5678/LeetCode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AsmaA5678/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AsmaA5678/LeetCode/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
@@ -336,6 +337,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AsmaA5678/LeetCode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AsmaA5678/LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [2373-largest-local-values-in-a-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [3446-sort-matrix-by-diagonals](https://github.com/AsmaA5678/LeetCode/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
 ## Queue
