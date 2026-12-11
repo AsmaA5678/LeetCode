@@ -1,19 +1,22 @@
 class Solution {
     public int[] occurrencesOfElement(int[] nums, int[] queries, int x) {
-        List<Integer> track=new ArrayList<>();
-        int[] result=new int[queries.length];
+        HashMap<Integer,Integer> map=new HashMap<>();
+        int count=1;
         for(int i=0;i<nums.length;i++){
             if(nums[i]==x){
-                track.add(i);
+                map.put(count,i);
+                count++;
             }
         }
+        int[] result=new int[queries.length];
         for(int i=0;i<queries.length;i++){
-            if(queries[i]> track.size()){
-                result[i]=-1;
+            if(map.containsKey(queries[i])){
+                result[i]=map.get(queries[i]);
             }else{
-                result[i]=track.get(queries[i]-1);
+                result[i]=-1;
             }
         }
         return result;
+        
     }
 }
