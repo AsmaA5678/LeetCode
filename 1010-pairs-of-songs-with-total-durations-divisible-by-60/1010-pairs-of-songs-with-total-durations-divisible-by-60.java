@@ -1,13 +1,12 @@
 class Solution {
     public int numPairsDivisibleBy60(int[] time) {
-        int[] count=new int[60];
-        int result=0;
+        int[] remainders=new int[60];
+        int count=0;
         for(int t:time){
-            int rest=t%60;
-            int complement=(60-rest)%60;
-            result+=count[complement];
-            count[rest]++;
+            int remain=t%60;
+            count+=remainders[(60-remain)%60];
+            remainders[remain]++;
         }
-        return result;
+        return count;
     }
 }
