@@ -1,26 +1,24 @@
 class Solution {
     public int longestPalindrome(String[] words) {
+        HashMap<String,Integer> map=new HashMap<>();
         int result=0;
-        HashMap<String,Integer> count=new HashMap<>();
-        for(int i=0;i<words.length;i++){
-            if(count.containsKey(words[i]) && count.get(words[i])!=0){
+        for(String word:words){
+            if(map.containsKey(word) && map.get(word)>0){
                 result+=4;
-                count.put(words[i],count.get(words[i])-1);
+                map.put(word,map.get(word)-1);
             }else{
                 StringBuilder reverse=new StringBuilder();
-                for(int j=1;j>=0;j--){
-                    reverse.append(words[i].charAt(j));
-                }
-                count.put(reverse.toString(),count.getOrDefault(reverse.toString(),0)+1);
+                reverse.append(word.charAt(1));
+                reverse.append(word.charAt(0));
+                map.put(reverse.toString(),map.getOrDefault(reverse.toString(),0)+1);
             }
         }
-        for(int i=0;i<words.length;i++){
-            if(count.containsKey(words[i]) && count.get(words[i])!=0 && words[i].charAt(0)==words[i].charAt(1)){
+        for(String word:map.keySet()){
+            if(map.get(word)>0 && word.charAt(0)==word.charAt(1)){
                 result+=2;
                 break;
             }
         }
         return result;
-        
     }
 }
