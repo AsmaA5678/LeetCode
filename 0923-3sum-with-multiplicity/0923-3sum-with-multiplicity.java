@@ -1,41 +1,27 @@
 class Solution {
     public int threeSumMulti(int[] arr, int target) {
-        Arrays.sort(arr);
-        long result=0;
-        final int MOD = 1_000_000_007;
-        for(int i=0;i<arr.length-2;i++){
-            int left=i+1;
-            int right=arr.length-1;
-            while(left<right){
-                if(arr[i]+arr[left]+arr[right]==target){
-                    if(arr[left]==arr[right]){
-                        int m=right-left+1;
-                        result=(result+(long)m*(m-1)/2)%MOD;
-                        break;
-                    }else{ 
-                        int x=1;
-                        while(left<right && arr[left]==arr[left+1]){
-                            x++;
-                            left++;
-                        } 
-                        int y=1;
-                        while(left<right && arr[right]==arr[right-1]){
-                            y++;
-                            right--;
-                        }
-                        result=(result+(long)x*y)%MOD;
-                        right--;
-                        left++;
-                    }
-                }else if(arr[i]+arr[left]+arr[right]>target){
-                    right--;
+        long MOD=1_000_000_007L;
+        long[] cnt=new long[101];
+        for(int num:arr){
+            cnt[num]++;
+        }
+        double result=0;
+        for(int i=0;i<=100;i++){
+            for(int j=i;j<=100;j++){
+                int k=target-i-j;
+                if(k<j || k>100) continue;
+                if(k==j && j==i){
+                    result+=cnt[i]*(cnt[i]-1)*(cnt[i]-2)/6;
+                }else if(k==j){
+                    result+=cnt[i]*(cnt[j]-1)*cnt[j]/2;
+                }else if(i==j){
+                    result+=cnt[i]*(cnt[i]-1)/2*cnt[k];
                 }else{
-                    left++;
+                    result+=cnt[i]*cnt[j]*cnt[k];
                 }
+                result%=MOD;
             }
-            
         }
         return (int)result;
-        
     }
 }
