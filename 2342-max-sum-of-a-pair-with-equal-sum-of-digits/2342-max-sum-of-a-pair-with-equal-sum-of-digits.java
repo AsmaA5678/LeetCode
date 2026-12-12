@@ -1,18 +1,17 @@
 class Solution {
     public int maximumSum(int[] nums) {
-        HashMap<Integer,Integer> map=new HashMap<>();
+        int[] digits=new int[82];
         int maxSum=-1;
-        for(int i=0;i<nums.length;i++){
-            int sumD=sumDigit(nums[i]);
-            if (map.containsKey(sumD)){
-                maxSum=Math.max(nums[i]+map.get(sumD),maxSum);
-                map.put(sumD,Math.max(nums[i],map.get(sumD)));
+        for(int num:nums){
+            int sumD=sumDigit(num);
+            if(digits[sumD]==0){
+                digits[sumD]=num;
             }else{
-                map.put(sumD,nums[i]);
-            }
-            
-        }
-        return maxSum;       
+                maxSum=Math.max(maxSum,num+digits[sumD]);
+                digits[sumD]=Math.max(digits[sumD],num);
+            }  
+        }   
+        return maxSum;    
     }
     public int sumDigit(int i){
         int sum=0;
