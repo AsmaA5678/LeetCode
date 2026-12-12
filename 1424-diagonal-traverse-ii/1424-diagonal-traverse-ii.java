@@ -1,22 +1,24 @@
 class Solution {
     public int[] findDiagonalOrder(List<List<Integer>> nums) {
-        Map<Integer,List<Integer>> map=new HashMap<>();
-        int n=0;
-        for(int i=0;i<nums.size();i++){
+        HashMap<Integer,ArrayList<Integer>> map=new HashMap<>();
+        int maxKey=0;
+        int size=0;
+        for(int i=nums.size()-1;i>=0;i--){
             for(int j=0;j<nums.get(i).size();j++){
-                map.putIfAbsent(i+j,new ArrayList<>());
-                map.get(i+j).add(nums.get(i).get(j));
-                n++;
+                map.computeIfAbsent(i+j,k->new ArrayList<>()).add(nums.get(i).get(j));
+                size++;
+                maxKey=Math.max(maxKey,i+j);
             }
         }
-        int[] result=new int[n];
-        int c=0;
-        for(int i=0;i<map.size();i++){
-            for(int j=map.get(i).size()-1;j>=0;j--){
-                result[c]=map.get(i).get(j);
-                c++;
+        
+        int[] ans = new int[size];
+        int index=0;
+        for (int i = 0; i <= maxKey; i++) {
+            for(int j=0;j<map.get(i).size();j++){
+                ans[index]=map.get(i).get(j);
+                index++;
             }
         }
-        return result;
+        return ans;    
     }
 }
