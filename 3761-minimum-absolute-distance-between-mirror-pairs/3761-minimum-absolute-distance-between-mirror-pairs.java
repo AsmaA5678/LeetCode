@@ -1,21 +1,23 @@
 class Solution {
     public int minMirrorPairDistance(int[] nums) {
-        HashMap<Integer,Integer> map= new HashMap<>();
-        int result=Integer.MAX_VALUE;
+        int min=Integer.MAX_VALUE;
+        HashMap<Integer,Integer> map=new HashMap<>();
         for(int i=0;i<nums.length;i++){
-            int current=nums[i];
-            int reverse=0;
-            while(current!=0){
-                reverse=reverse*10 + current%10;
-                current/=10;
-            }
             if(map.containsKey(nums[i])){
-                result=Math.min(result,Math.abs(i-map.get(nums[i])));
+                min=Math.min(min,i-map.get(nums[i]));
             }
-            map.put(reverse,i);
+            map.put(reverse(nums[i]),i);
+            
         }
-        if( result==Integer.MAX_VALUE) return -1;
-        return result;
+        return min==Integer.MAX_VALUE?-1:min;
         
+    }
+    public int reverse(int num){
+        int result=0;
+        while(num!=0){
+            result=result*10+num%10;
+            num/=10;
+        }
+        return result;
     }
 }
