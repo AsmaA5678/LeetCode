@@ -5,11 +5,10 @@ class Solution {
         return count1-count2;
     }
     public int countSubArrays(int[] nums,int goal){
-        if (goal<0) return 0;
         int left=0;
         int right=0;
-        int sum=0;
         int count=0;
+        int sum=0;
         while(right<nums.length){
             sum+=nums[right]%2;
             while(sum>goal){
@@ -21,5 +20,5 @@ class Solution {
         }
         return count;
     }
-
+    //[3,4,6,5,7]
 }
