@@ -23,6 +23,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0066-plus-one](https://github.com/AsmaA5678/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0068-text-justification](https://github.com/AsmaA5678/LeetCode/tree/main/0068-text-justification/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/AsmaA5678/LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/AsmaA5678/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0088-merge-sorted-array](https://github.com/AsmaA5678/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/AsmaA5678/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AsmaA5678/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -392,6 +393,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AsmaA5678/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0739-daily-temperatures](https://github.com/AsmaA5678/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/AsmaA5678/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AsmaA5678/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -402,6 +404,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AsmaA5678/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0739-daily-temperatures](https://github.com/AsmaA5678/LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AsmaA5678/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
@@ -420,4 +423,8 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/AsmaA5678/LeetCode/tree/main/0231-power-of-two/) | Easy |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AsmaA5678/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->
