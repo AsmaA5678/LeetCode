@@ -56,6 +56,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1248-count-number-of-nice-subarrays](https://github.com/AsmaA5678/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1329-sort-the-matrix-diagonally](https://github.com/AsmaA5678/LeetCode/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1424-diagonal-traverse-ii](https://github.com/AsmaA5678/LeetCode/tree/main/1424-diagonal-traverse-ii/) | Medium |
 | [1470-shuffle-the-array](https://github.com/AsmaA5678/LeetCode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/AsmaA5678/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -165,6 +166,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0905-sort-array-by-parity](https://github.com/AsmaA5678/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0923-3sum-with-multiplicity](https://github.com/AsmaA5678/LeetCode/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/AsmaA5678/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
+| [1329-sort-the-matrix-diagonally](https://github.com/AsmaA5678/LeetCode/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1424-diagonal-traverse-ii](https://github.com/AsmaA5678/LeetCode/tree/main/1424-diagonal-traverse-ii/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AsmaA5678/LeetCode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/2342-max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium |
@@ -339,6 +341,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0835-image-overlap](https://github.com/AsmaA5678/LeetCode/tree/main/0835-image-overlap/) | Medium |
 | [0867-transpose-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AsmaA5678/LeetCode/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1329-sort-the-matrix-diagonally](https://github.com/AsmaA5678/LeetCode/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AsmaA5678/LeetCode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AsmaA5678/LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
