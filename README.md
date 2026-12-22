@@ -50,6 +50,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0923-3sum-with-multiplicity](https://github.com/AsmaA5678/LeetCode/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/AsmaA5678/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/AsmaA5678/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
+| [1001-grid-illumination](https://github.com/AsmaA5678/LeetCode/tree/main/1001-grid-illumination/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/AsmaA5678/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/AsmaA5678/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1046-last-stone-weight](https://github.com/AsmaA5678/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
@@ -261,6 +262,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0923-3sum-with-multiplicity](https://github.com/AsmaA5678/LeetCode/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/AsmaA5678/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/AsmaA5678/LeetCode/tree/main/0954-array-of-doubled-pairs/) | Medium |
+| [1001-grid-illumination](https://github.com/AsmaA5678/LeetCode/tree/main/1001-grid-illumination/) | Hard |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/AsmaA5678/LeetCode/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/AsmaA5678/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/AsmaA5678/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
