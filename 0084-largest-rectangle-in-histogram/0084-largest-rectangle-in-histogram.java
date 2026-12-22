@@ -6,7 +6,7 @@ class Solution {
         int n = heights.length;
         int best = 0;
 
-        Stack<Integer> stack = new Stack<>();
+        Deque<Integer> stack = new ArrayDeque<>();
 
         for (int i = 0; i <= n; i++) {
 
