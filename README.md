@@ -66,6 +66,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AsmaA5678/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1816-truncate-sentence](https://github.com/AsmaA5678/LeetCode/tree/main/1816-truncate-sentence/) | Easy |
+| [1861-rotating-the-box](https://github.com/AsmaA5678/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AsmaA5678/LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/AsmaA5678/LeetCode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AsmaA5678/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -99,6 +100,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0905-sort-array-by-parity](https://github.com/AsmaA5678/LeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0923-3sum-with-multiplicity](https://github.com/AsmaA5678/LeetCode/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/AsmaA5678/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1861-rotating-the-box](https://github.com/AsmaA5678/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/AsmaA5678/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -349,6 +351,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1329-sort-the-matrix-diagonally](https://github.com/AsmaA5678/LeetCode/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1572-matrix-diagonal-sum](https://github.com/AsmaA5678/LeetCode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/AsmaA5678/LeetCode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1861-rotating-the-box](https://github.com/AsmaA5678/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AsmaA5678/LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [2373-largest-local-values-in-a-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [3446-sort-matrix-by-diagonals](https://github.com/AsmaA5678/LeetCode/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
