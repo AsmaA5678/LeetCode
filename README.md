@@ -76,6 +76,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/2342-max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/AsmaA5678/LeetCode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AsmaA5678/LeetCode/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
+| [2540-minimum-common-value](https://github.com/AsmaA5678/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/AsmaA5678/LeetCode/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/AsmaA5678/LeetCode/tree/main/3160-find-the-number-of-distinct-colors-among-the-balls/) | Medium |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/AsmaA5678/LeetCode/tree/main/3185-count-pairs-that-form-a-complete-day-ii/) | Medium |
@@ -102,6 +103,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [1768-merge-strings-alternately](https://github.com/AsmaA5678/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1861-rotating-the-box](https://github.com/AsmaA5678/LeetCode/tree/main/1861-rotating-the-box/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/AsmaA5678/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2540-minimum-common-value](https://github.com/AsmaA5678/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +115,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0713-subarray-product-less-than-k](https://github.com/AsmaA5678/LeetCode/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/AsmaA5678/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/AsmaA5678/LeetCode/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2540-minimum-common-value](https://github.com/AsmaA5678/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -275,6 +278,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AsmaA5678/LeetCode/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AsmaA5678/LeetCode/tree/main/2342-max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AsmaA5678/LeetCode/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
+| [2540-minimum-common-value](https://github.com/AsmaA5678/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/AsmaA5678/LeetCode/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/AsmaA5678/LeetCode/tree/main/3160-find-the-number-of-distinct-colors-among-the-balls/) | Medium |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/AsmaA5678/LeetCode/tree/main/3185-count-pairs-that-form-a-complete-day-ii/) | Medium |
